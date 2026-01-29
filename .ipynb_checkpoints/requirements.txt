@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+tensorflow
+matplotlib
+torch
+seaborn
+feature-engine
+scipy
